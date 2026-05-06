@@ -1,0 +1,13 @@
+{
+  "name": "CineWatch",
+  "short_name": "CineWatch",
+  "description": "Your personal movie journal",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d0e12",
+  "theme_color": "#0d0e12",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }
+  ]
+}
